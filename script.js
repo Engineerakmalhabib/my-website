@@ -3,4 +3,4 @@ function showMessage() {
 }function changeText() {
     document.getElementById("demo").innerHTML = "Thank You!";
 }function showGoal() {
-    alert("I want to become a web developer");}
+    alert("I want to become a professional web developer");}
