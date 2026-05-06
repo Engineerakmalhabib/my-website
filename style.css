@@ -1,0 +1,182 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgba(255, 0, 0, 0.19);
+    text-align: left;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+h2 {
+    color: #0f4074ef;
+}
+
+p {
+    color: #660850;
+}
+
+img {
+    border-radius: 0%;
+    margin-top: 10px;
+    border: 3px solid #29299d56;
+    justify-content: flex-start;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 3px;
+     transition: 0.3s;
+}
+
+a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: white;
+    color: blue;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+a:hover {
+    background-color: rgba(26, 172, 60, 0.297);
+}
+/* Links (YouTube button style) */
+a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #1e90ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: #0d6efd;
+}
+/* Center the whole page */
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+
+/* Main card */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    margin: left;   /* centers it */
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+     transition: 0.3s;
+     transform: translateY(-5px);
+}
+a {
+    transition: 0.3s;
+}
+
+a:hover {
+    transform: scale(1.05);
+}
+
+/* Image styling */
+ img {
+    margin-top: 10px;
+    border: 3px solid #29299d56;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+    display: block;
+} 
+    img:hover {
+    transform: rotate(5deg);
+}
+
+/* Buttons */
+button {
+    margin-top: 10px;
+    padding: 10px 10px;
+    border: none;
+    background-color: #1e90ff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d6efd;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+/* For mobile devices */
+@media (max-width: 600px) 
+
+{
+
+    body {
+        background-color: lightblue;
+    }
+
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    img {
+        width: 80px;
+        height: 80px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    a {
+        display: block;
+        width: 100%;
+    }
+}
+/* Smooth hovers for buttons */
+button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #1e90ff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;   /* smooth animation */
+}
+
+button:hover {
+    background-color: #0d6efd;
+    transform: scale(1.1);   /* slight zoom */
+}
